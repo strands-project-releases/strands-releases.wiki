@@ -6,7 +6,7 @@ This follows the usual Ubuntu way of installing packages.
 
 1. Add the STRANDS key to verify packages: 
 
-   ```curl http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add -```
+   ```curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add -```
 1. Add the STRANDS repository: 
 
    ```sudo apt-add-repository http://lcas.lincoln.ac.uk/repos/building```
