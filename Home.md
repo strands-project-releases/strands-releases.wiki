@@ -13,3 +13,5 @@ This follows the usual Ubuntu way of installing packages.
 1. update your index: 
 
    ```sudo apt-get update```
+
+1. install any packages you want using `sudo apt-get install <pkg-name>`
