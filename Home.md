@@ -1,4 +1,4 @@
-The [STRANDS project](http://strands-project.eu) is releasing Ubuntu packages for simplified deployment of its software outcomes. Currently, only [ROS Hydro](http://wiki.ros.org/hydro) on [Ubuntu precise](http://releases.ubuntu.com/12.04/) for 64-bit architectures is being supported, but that will be extended to other distributions soon.
+The [STRANDS project](http://strands-project.eu) is releasing Ubuntu packages for simplified deployment of its software outcomes. Currently, only [ROS Hydro](http://wiki.ros.org/hydro) on [Ubuntu precise](http://releases.ubuntu.com/12.04/) [ROS Indigo](http://wiki.ros.org/indigo) on [Ubuntu trusty](http://releases.ubuntu.com/14.04/), both for 64-bit architectures only, are being supported. Note all packages are yet available on both ROS distributions. Check this [up-to-date report](https://lcas.lincoln.ac.uk/jenkins/job/generate_report/lastSuccessfulBuild/artifact/report.html).
 
 # Using the STRANDS repository
 
