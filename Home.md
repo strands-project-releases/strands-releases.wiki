@@ -1,6 +1,10 @@
-The [STRANDS project](http://strands-project.eu) is committed to release its outcomes as open source. To ease use by others and simply installation, we are releasing Ubuntu binary and source packages for most of our software development. 
+The [STRANDS project](http://strands-project.eu) is committed to release its outcomes as open source. 
+![github](https://camo.githubusercontent.com/82b228a3648bf44fc1163ef44c62fcc60081495e/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f6769746875622f726962626f6e732f666f726b6d655f6c6566745f7265645f6161303030302e706e67)
+
+Nearly all our software outcomes are available from our [github organisation](https://github.com/strands-project). 
+To ease use by others and simply installation, we are releasing Ubuntu binary and source packages for most of our software development. 
 STRANDS software is mostly based on [ROS](http://www.ros.org/) with currently [ROS Hydro](http://wiki.ros.org/hydro) on [Ubuntu precise](http://releases.ubuntu.com/12.04/) and [ROS Indigo](http://wiki.ros.org/indigo) on [Ubuntu trusty](http://releases.ubuntu.com/14.04/) being officially supported by STRANDS.
-The binary packages we provide are for 64-bit architectures (`amd64`) only, due to limited capacity of our own build farm. Please note, that not all STRANDS packages are yet available on both ROS distributions. Check this [up-to-date report](https://lcas.lincoln.ac.uk/jenkins/job/repositories_report/lastSuccessfulBuild/artifact/repo.html) for details about packages hosted by us.
+While some more mature packages are directly released in to the ROS universe, most of our software is hosted on our repositories. The binary packages we host ourselves are for 64-bit architectures (`amd64`) only, due to limited capacity of our own build farm. Please note, that not all STRANDS packages are yet available on both ROS distributions. Check this [up-to-date report](https://lcas.lincoln.ac.uk/jenkins/job/repositories_report/lastSuccessfulBuild/artifact/repo.html) for details about packages hosted by us.
 
 # Using the STRANDS repository
 
