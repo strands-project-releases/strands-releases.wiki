@@ -22,18 +22,28 @@ This follows the usual Ubuntu way of installing packages.
 
 1. install any packages you want using `sudo apt-get install <pkg-name>`
 
+
+
+
+
 # Developing in the STRANDS environment
 
 In order to resolve packages that are _not_ in the official ROS repositories, but in STRANDS' own, you need to make `rosdep` aware of this. Here's the easiest way to do this:
 
 ## One time setup on your computer (for your accout)
 
-- Tell ROS to use STRANDS' own ROS index! Put the following in ` ~/.config/rosdistro/config.yaml`:
+1. Tell ROS to use STRANDS' own ROS index! Put the following in ` ~/.config/rosdistro/config.yaml`:
 
   ```
 index_url: https://raw.github.com/strands-project/rosdistro/strands-devel/index.yaml
   ```
   Now ROS will consult STRANDS' own [distribution.yaml](https://github.com/strands-project/rosdistro/blob/strands-devel/hydro/distribution.yaml), which is the central configuration file listing _all_ packages available for a ROS distribution. Our version is regularly (daily) updated pulling in changes from the official ROS distro, but has our own packages added.
+1. Tell ROS to also resolve dependencies using STRANDS' own rosdep file, by running
+
+  ```
+sudo curl -o /etc/ros/rosdep/sources.list.d/50-strands.list https://raw.githubusercontent.com/strands-project/rosdistro/strands-devel/rosdep/sources.list.d/50-strands.list
+  rosdep update
+  ```
 
 
 
