@@ -23,8 +23,14 @@ This follows the usual Ubuntu way of installing packages.
 1. install any packages you want using `sudo apt-get install <pkg-name>`
 
 
+## A few useful packages to install
 
+1. The MORSE Simulator package (including blender and the correct python version): `sudo apt-get install morse-blender-2.65-py-3.3`
+1. STRANDS simulation environment: `sudo apt-get install ros-hydro-strands-morse`
+1. Drivers for the SCITOS robot: `sudo apt-get install ros-hydro-scitos_drivers`
+1. A remote control for the robot using a GamePad: `sudo apt-get install ros-hydro-scitos-teleop`
 
+More to come soon!
 
 # Developing in the STRANDS environment
 
