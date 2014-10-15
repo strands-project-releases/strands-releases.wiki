@@ -6,6 +6,7 @@ To ease use by others and simply installation, we are releasing Ubuntu binary an
 STRANDS software is mostly based on [ROS](http://www.ros.org/) with currently [ROS Hydro](http://wiki.ros.org/hydro) on [Ubuntu precise](http://releases.ubuntu.com/12.04/) and [ROS Indigo](http://wiki.ros.org/indigo) on [Ubuntu trusty](http://releases.ubuntu.com/14.04/) being officially supported by STRANDS.
 While some more mature packages are directly released in to the ROS universe, most of our software is hosted on our repositories. The binary packages we host ourselves are for 64-bit architectures (`amd64`) only, due to limited capacity of our own build farm. Please note, that not all STRANDS packages are yet available on both ROS distributions. Check this [up-to-date report](https://lcas.lincoln.ac.uk/jenkins/job/repositories_report/lastSuccessfulBuild/artifact/repo.html) for details about packages hosted by us.
 
+Check out our [STRANDS Release Status Reports](https://github.com/strands-project-releases/strands-releases/wiki/STRANDS-Release-Status)
 # Using the STRANDS repository
 
 This follows the usual Ubuntu way of installing packages.
