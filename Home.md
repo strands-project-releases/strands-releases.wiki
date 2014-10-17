@@ -16,7 +16,7 @@ This follows the usual Ubuntu way of installing packages.
    ```curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add -```
 1. Add the STRANDS repository: 
 
-   ```sudo apt-add-repository http://lcas.lincoln.ac.uk/repos/building```
+   ```sudo apt-add-repository http://lcas.lincoln.ac.uk/repos/release```
 1. update your index: 
 
    ```sudo apt-get update```
