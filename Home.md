@@ -45,12 +45,14 @@ In order to resolve packages that are _not_ in the official ROS repositories, bu
 index_url: https://raw.github.com/strands-project/rosdistro/strands-devel/index.yaml
   ```
   Now ROS will consult STRANDS' own [distribution.yaml](https://github.com/strands-project/rosdistro/blob/strands-devel/hydro/distribution.yaml), which is the central configuration file listing _all_ packages available for a ROS distribution. Our version is regularly (daily) updated pulling in changes from the official ROS distro, but has our own packages added.
-1. Tell ROS to also resolve dependencies using STRANDS' own rosdep file, by running
+1. Tell ROS to also resolve dependencies also using STRANDS' own rosdep file, by running
 
   ```
 sudo curl -o /etc/ros/rosdep/sources.list.d/50-strands.list https://raw.githubusercontent.com/strands-project/rosdistro/strands-devel/rosdep/sources.list.d/50-strands.list
   rosdep update
   ```
 
+## Releasing to the STRANDS Ubuntu Repository
 
+1. Make sure you have configured your system to use the STRANDS ROS index (see [above]())
 
