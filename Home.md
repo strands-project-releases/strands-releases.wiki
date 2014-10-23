@@ -54,4 +54,12 @@ sudo curl -o /etc/ros/rosdep/sources.list.d/50-strands.list https://raw.githubus
 
 ## Releasing to the STRANDS Ubuntu Repository
 
-1. Make sure you have configured your system to use the STRANDS ROS index (see [above](#one-time-setup-on-your-computer-for-your-accout))
+If no version of your reposiory has ever been released yet, get in touch with marc@hanheide.net (or if you are a STRANDS member read [this](https://github.com/strands-project/strands_management/wiki/STRANDS-release-procedures#releasing-a-repository-eg-mongodb_store-for-the-first-time))
+
+1. Make sure you have configured your system to use the STRANDS ROS index (see [above](#one-time-setup-on-your-computer-for-your-accout)).
+1. simply follow this [simple guide](http://wiki.ros.org/bloom/Tutorials/ReleaseCatkinPackage#bloom.2BAC8-Tutorials.2BAC8-PrepareUpstream.Preparing_the_Upstream_Repository) to prepare your upstream repository. Usually this involved the following steps:
+  1. `catkin_generate_changelog` to generate Debian Changelogs form git log
+  1. `git commit -a -m "updated Changelogs"` to commit the new logs
+  1. `catkin_prepare_release` to bump the version number and tag the source with it (with `--bump {major|minor|patch}` to choose which version part to increase)
+1. run `bloom-release` as described [here](http://wiki.ros.org/bloom/Tutorials/ReleaseCatkinPackage#Release_the_catkin_Package), usually something like this: `bloom-release mongodb_store --track hydro --rosdistro hydro` with `hydro` replaced by `indigo` where needed and `mongodb_store` replaces with the name of you repository as configured in https://github.com/strands-project/rosdistro
+  
