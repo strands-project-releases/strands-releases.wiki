@@ -61,5 +61,13 @@ If no version of your reposiory has ever been released yet, get in touch with ma
   1. `catkin_generate_changelog` to generate Debian Changelogs form git log
   1. `git commit -a -m "updated Changelogs"` to commit the new logs
   1. `catkin_prepare_release` to bump the version number and tag the source with it (with `--bump {major|minor|patch}` to choose which version part to increase)
-1. run `bloom-release` as described [here](http://wiki.ros.org/bloom/Tutorials/ReleaseCatkinPackage#Release_the_catkin_Package), usually something like this: `bloom-release mongodb_store --track hydro --rosdistro hydro` with `hydro` replaced by `indigo` where needed and `mongodb_store` replaces with the name of you repository as configured in https://github.com/strands-project/rosdistro
+1. run `bloom-release` as described [here](http://wiki.ros.org/bloom/Tutorials/ReleaseCatkinPackage#Release_the_catkin_Package), usually something like this: `bloom-release mongodb_store -t hydro -r hydro` with `hydro` replaced by `indigo` where needed and `mongodb_store` replaces with the name of you repository as configured in https://github.com/strands-project/rosdistro
+
+## Release to the official ROS rosdistro
+
+Same steps as above, but the `bloom-release` command needs another environment variable to be defined: 
+
+```
+ROSDISTRO_INDEX_URL=https://raw.github.com/ros/rosdistro/master/index.yaml bloom-release mongodb_store -r hydro -t hydri
+```
   
