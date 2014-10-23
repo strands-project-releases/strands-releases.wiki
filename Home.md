@@ -54,5 +54,4 @@ sudo curl -o /etc/ros/rosdep/sources.list.d/50-strands.list https://raw.githubus
 
 ## Releasing to the STRANDS Ubuntu Repository
 
-1. Make sure you have configured your system to use the STRANDS ROS index (see [above]())
-
+1. Make sure you have configured your system to use the STRANDS ROS index (see [above](#one-time-setup-on-your-computer-for-your-accout))
