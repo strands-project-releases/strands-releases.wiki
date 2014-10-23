@@ -38,6 +38,8 @@ More to come soon!
 
 __DISCLAIMER: If you just want to use STRANDS software, no need to read further than this. You are ready to go! The following is for people who want to develop and release STRANDS software.__
 
+***
+
 # Developing in the STRANDS environment
 
 In order to resolve packages that are _not_ in the official ROS repositories, but in STRANDS' own, you need to make `rosdep` aware of this. Here's the easiest way to do this:
