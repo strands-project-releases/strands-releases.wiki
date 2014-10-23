@@ -65,6 +65,8 @@ If no version of your reposiory has ever been released yet, get in touch with ma
 
 ## Release to the official ROS rosdistro
 
+__Disclaimer: Usually you don't do this, but the software management team will release version that are considered stable to the official repos__
+
 Same steps as above, but the `bloom-release` command needs another environment variable to be defined: 
 
 ```
