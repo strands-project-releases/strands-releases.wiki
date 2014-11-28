@@ -8,10 +8,9 @@ While some more mature packages are directly released in to the ROS universe, mo
 
 Check out our [STRANDS Release Status Reports](https://github.com/strands-project-releases/strands-releases/wiki/STRANDS-Release-Status)
 # Using the STRANDS repository
+These steps are for a system administrator who wants to install STRANDS' release packages:
 
-This follows the usual Ubuntu way of installing packages.
-
-1. Add the STRANDS key to verify packages: 
+1. Add the STRANDS public key to verify packages: 
 
    ```curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add -```
 1. Add the STRANDS repository: 
@@ -23,16 +22,18 @@ This follows the usual Ubuntu way of installing packages.
 
 1. install any packages you want using `sudo apt-get install <pkg-name>`
 
-
 ## A few useful packages to install
 
-1. The MORSE Simulator package (including blender and the correct python version): `sudo apt-get install morse-blender-2.65-py-3.3`
-1. STRANDS simulation environment: `sudo apt-get install ros-hydro-strands-morse`
-1. Drivers for the SCITOS robot: `sudo apt-get install ros-hydro-scitos_drivers`
-1. A remote control for the robot using a GamePad: `sudo apt-get install ros-hydro-scitos-teleop`
+1. The STRANDS "Desktop" meta package (containing almost all packages that can be run in simulation (see below) or also on other robots than the ones used in STRANDS. This is what most users want!): 
 
-More to come soon!
+  ```
+sudo apt-get install ros-hydro-strands-desktop
+  ```
+1. The STRANDS ROBOT package (similar to "Desktop", but with drivers and utils for the STRANDS Scitos robot and without simulation tools and packages): 
 
+  ```
+sudo apt-get install ros-hydro-strands-morse
+  ```
 
 ***
 
@@ -42,22 +43,26 @@ __DISCLAIMER: If you just want to use STRANDS software, no need to read further 
 
 # Developing in the STRANDS environment
 
-In order to resolve packages that are _not_ in the official ROS repositories, but in STRANDS' own, you need to make `rosdep` aware of this. Here's the easiest way to do this:
+We assume the previous steps of installing packages to have completed successfully here.
 
-## One time setup on your computer (for your accout)
+## One time setup on a computer (by sys admin)
+
+In order to resolve packages that are _not_ in the official ROS repositories, but in STRANDS' own, you need to make `rosdep` aware of this. 
+
+1. Initialise the rosdep system globally: `sudo rosdep init`
+1. add STRANDS dependencies `sudo curl -o /etc/ros/rosdep/sources.list.d/50-strands.list https://raw.githubusercontent.com/strands-project/rosdistro/strands-devel/rosdep/sources.list.d/50-strands.list`
+
+## One time setup in a user's account (for a developer)
+
+The ROS index plays a vital role in any ROS system. STRANDS uses its own [ROS distro](https://github.com/strands-project/rosdistro) configuration, which is the central configuration place listing _all_ packages available for a ROS distribution. Our STRANDS version of rosdistro is regularly (daily) updated, pulling in changes from the official [ROS distro](https://github.com/ros/rosdistro), but has our own packages added.
 
 1. Tell ROS to use STRANDS' own ROS index! Put the following in ` ~/.config/rosdistro/config.yaml`:
 
   ```
 index_url: https://raw.github.com/strands-project/rosdistro/strands-devel/index.yaml
   ```
-  Now ROS will consult STRANDS' own [distribution.yaml](https://github.com/strands-project/rosdistro/blob/strands-devel/hydro/distribution.yaml), which is the central configuration file listing _all_ packages available for a ROS distribution. Our version is regularly (daily) updated pulling in changes from the official ROS distro, but has our own packages added.
-1. Tell ROS to also resolve dependencies also using STRANDS' own rosdep file, by running
 
-  ```
-sudo curl -o /etc/ros/rosdep/sources.list.d/50-strands.list https://raw.githubusercontent.com/strands-project/rosdistro/strands-devel/rosdep/sources.list.d/50-strands.list
-  rosdep update
-  ```
+1. update your rosdep cache:`rosdep update`
 
 ## Releasing to the STRANDS Ubuntu Repository
 
