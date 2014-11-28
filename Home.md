@@ -10,12 +10,15 @@ Check out our [STRANDS Release Status Reports](https://github.com/strands-projec
 # Using the STRANDS repository
 These steps are for a system administrator who wants to install STRANDS' release packages:
 
-1. Add the STRANDS public key to verify packages: 
+1. Enable the ROS repositories: Accomplish steps 1.1-1.3 in http://wiki.ros.org/hydro/Installation/Ubuntu#Installation. No need to do the following steps after 1.3 for now.
 
-   ```curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add -```
-1. Add the STRANDS repository: 
+1. Enable the STRANDS repositories:
+  1. Add the STRANDS public key to verify packages: 
 
-   ```sudo apt-add-repository http://lcas.lincoln.ac.uk/repos/release```
+     ```curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add -```
+  1. Add the STRANDS repository: 
+
+     ```sudo apt-add-repository http://lcas.lincoln.ac.uk/repos/release```
 1. update your index: 
 
    ```sudo apt-get update```
