@@ -35,7 +35,7 @@ sudo apt-get install ros-hydro-strands-desktop
 1. The STRANDS ROBOT package (similar to "Desktop", but with drivers and utils for the STRANDS Scitos robot and without simulation tools and packages): 
 
   ```
-sudo apt-get install ros-hydro-strands-morse
+sudo apt-get install ros-hydro-strands-robot
   ```
 
 ***
