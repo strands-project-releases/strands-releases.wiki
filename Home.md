@@ -38,6 +38,22 @@ sudo apt-get install ros-hydro-strands-desktop
 sudo apt-get install ros-hydro-strands-robot
   ```
 
+__Known Issues:__
+
+If you see 
+```
+The following packages have unmet dependencies.
+ ros-hydro-strands-desktop : Depends: ros-hydro-strands-base but it is not going to be installed
+```
+
+or similar, please uninstall `libqwt-dev` as it conflicts with some dependencies, and `apt-get` doesn't report that properly:
+
+```
+sudo apt-get autoremove --purge libqwt-dev
+```
+
+(thanks to https://github.com/lucasb-eyer/strands_karl#basics)
+
 ***
 
 __DISCLAIMER: If you just want to use STRANDS software, no need to read further than this. _You are ready to go!_ The following is for people who want to develop and release STRANDS software.__
