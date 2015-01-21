@@ -3,14 +3,14 @@ The [STRANDS project](http://strands-project.eu) is committed to release its out
 
 Nearly all our software outcomes are available from our [github organisation](https://github.com/strands-project). 
 To ease use by others and simply installation, we are releasing Ubuntu binary and source packages for most of our software development. 
-STRANDS software is mostly based on [ROS](http://www.ros.org/) with currently [ROS Hydro](http://wiki.ros.org/hydro) on [Ubuntu precise](http://releases.ubuntu.com/12.04/) and [ROS Indigo](http://wiki.ros.org/indigo) on [Ubuntu trusty](http://releases.ubuntu.com/14.04/) being officially supported by STRANDS.
+STRANDS software is mostly based on [ROS](http://www.ros.org/) with currently [ROS Hydro](http://wiki.ros.org/hydro) on [Ubuntu precise](http://releases.ubuntu.com/12.04/) and [ROS Indigo](http://wiki.ros.org/indigo) on [Ubuntu trusty](http://releases.ubuntu.com/14.04/) being officially supported by STRANDS (Indigo is the default since January 2015).
 While some more mature packages are directly released in to the ROS universe, most of our software is hosted on our repositories. The binary packages we host ourselves are for 64-bit architectures (`amd64`) only, due to limited capacity of our own build farm. Please note, that not all STRANDS packages are yet available on both ROS distributions. Check this [up-to-date report](https://lcas.lincoln.ac.uk/jenkins/job/repositories_report/lastSuccessfulBuild/artifact/repo.html) for details about packages hosted by us.
 
 Check out our [STRANDS Release Status Reports](https://github.com/strands-project-releases/strands-releases/wiki/STRANDS-Release-Status)
 # Using the STRANDS repository
 These steps are for a system administrator who wants to install STRANDS' release packages:
 
-1. Enable the ROS repositories: Accomplish steps 1.1-1.3 in http://wiki.ros.org/hydro/Installation/Ubuntu#Installation. No need to do the following steps after 1.3 for now.
+1. Enable the ROS repositories: Accomplish steps 1.1-1.3 in http://wiki.ros.org/indigo/Installation/Ubuntu#Installation. No need to do the following steps after 1.3 for now.
 
 1. Enable the STRANDS repositories:
   1. Add the STRANDS public key to verify packages: 
@@ -30,12 +30,12 @@ These steps are for a system administrator who wants to install STRANDS' release
 1. The STRANDS "Desktop" meta package (containing almost all packages that can be run in simulation (see below) or also on other robots than the ones used in STRANDS. This is what most users want!): 
 
   ```
-sudo apt-get install ros-hydro-strands-desktop
+sudo apt-get install ros-indigo-strands-desktop
   ```
 1. The STRANDS ROBOT package (similar to "Desktop", but with drivers and utils for the STRANDS Scitos robot and without simulation tools and packages): 
 
   ```
-sudo apt-get install ros-hydro-strands-robot
+sudo apt-get install ros-indigo-strands-robot
   ```
 
 __Known Issues:__
@@ -43,7 +43,7 @@ __Known Issues:__
 If you see 
 ```
 The following packages have unmet dependencies.
- ros-hydro-strands-desktop : Depends: ros-hydro-strands-base but it is not going to be installed
+ ros-indigo-strands-desktop : Depends: ros-indigo-strands-base but it is not going to be installed
 ```
 
 or similar, please uninstall `libqwt-dev` as it conflicts with some dependencies, and `apt-get` doesn't report that properly:
@@ -101,6 +101,6 @@ __Disclaimer: Usually you don't do this, but the software management team will r
 Same steps as above, but the `bloom-release` command needs another environment variable to be defined: 
 
 ```
-ROSDISTRO_INDEX_URL=https://raw.github.com/ros/rosdistro/master/index.yaml bloom-release mongodb_store -r hydro -t hydri
+ROSDISTRO_INDEX_URL=https://raw.github.com/ros/rosdistro/master/index.yaml bloom-release mongodb_store -r hydro -t hydro
 ```
   
