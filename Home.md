@@ -94,6 +94,8 @@ If no version of your reposiory has ever been released yet, get in touch with ma
   1. `catkin_prepare_release` to bump the version number and tag the source with it (with `--bump {major|minor|patch}` to choose which version part to increase)
 1. run `bloom-release` as described [here](http://wiki.ros.org/bloom/Tutorials/ReleaseCatkinPackage#Release_the_catkin_Package), usually something like this: `bloom-release mongodb_store -t hydro -r hydro` with `hydro` replaced by `indigo` where needed and `mongodb_store` replaces with the name of you repository as configured in https://github.com/strands-project/rosdistro
 
+__Update: Now [Jenkins](https://lcas.lincoln.ac.uk/jenkins/) has the powers to re-release repositories automatically. The requirement is that you have previously released the repository to the respective ROS distribution one before manually. Simply trigger a build of [prepare-release](https://lcas.lincoln.ac.uk/jenkins/job/prepare-release/build?delay=0sec) with the parameters filled in. You need a jenkins login to do so, ask [Marc Hanheide](mailto:marc@hanheide.net) to get one.
+
 ## Release to the official ROS rosdistro
 
 __Disclaimer: Usually you don't do this, but the software management team will release version that are considered stable to the official repos__
