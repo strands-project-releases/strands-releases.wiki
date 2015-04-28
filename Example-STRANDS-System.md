@@ -29,7 +29,7 @@ roslaunch mongodb_store mongodb_store.launch db_path:=$DATA_DIR/strands_sim_exam
 The STRANDS navigation system relies on continuous navigation (using movebase) and higher-level topological navigation. We have already created a topological map for the Birmingham simulation environment. You add this to the database as follows (assuming you have already launched `mongodb_store` as above). 
 
 ```bash
-rosrun topological_utils insert_map.py $(rospack find strands_morse)/bham/maps/cs_lg_sim.tplg/maps/aaf_sim.tmap cs_lg cs_lg
+rosrun topological_utils insert_map.py $(rospack find strands_morse)/bham/maps/cs_lg_sim.tplg cs_lg cs_lg
 ```
 
 If you wish to create your own topological map, follow [the topological navigation README](https://github.com/strands-project/strands_navigation/tree/indigo-devel/topological_navigation)/
