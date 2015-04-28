@@ -50,11 +50,13 @@ The robot docks on its charging station using a visual docking process. This nee
 roslaunch scitos_docking charging.launch
 ```
 
-The calibrate the docking software
+Then calibrate the docking software
 
 ```bash
 rosrun scitos_docking visual_charging_client calibrate 100
 ```
+
+After this you can kill the `charging.launch` file as it will be launched again later as part of the full system.
 
 ### UI
 
