@@ -3,7 +3,7 @@ The [STRANDS project](http://strands-project.eu) is committed to release its out
 
 Nearly all our software outcomes are available from our [github organisation](https://github.com/strands-project). 
 To ease use by others and simply installation, we are releasing Ubuntu binary and source packages for most of our software development. 
-STRANDS software is mostly based on [ROS](http://www.ros.org/). We actively maintain and support software packages for [ROS Indigo](http://wiki.ros.org/indigo) on [Ubuntu trusty](http://releases.ubuntu.com/14.04/), but have some packages also available for [ROS Hydro](http://wiki.ros.org/hydro) on [Ubuntu precise](http://releases.ubuntu.com/12.04/), still. (Indigo is the project's default since January 2015).
+STRANDS software is mostly based on [ROS](http://www.ros.org/). We actively maintain and support software packages for [ROS Indigo](http://wiki.ros.org/indigo) on [Ubuntu trusty](http://releases.ubuntu.com/14.04/) (Indigo is the project's default and only supported distribution since January 2015).
 While some more mature packages are directly released in to the ROS universe, most of our software is hosted on our repositories. The binary packages we host ourselves are for 64-bit architectures (`amd64`) only, due to limited capacity of our own build farm. Check this [up-to-date report](https://lcas.lincoln.ac.uk/jenkins/job/repositories_report/lastSuccessfulBuild/artifact/repo.html) for details about packages hosted by us.
 
 Check out our [STRANDS Release Status Reports](https://github.com/strands-project-releases/strands-releases/wiki/STRANDS-Release-Status)
