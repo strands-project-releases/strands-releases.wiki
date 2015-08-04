@@ -110,6 +110,6 @@ __Disclaimer: Usually you don't do this, but the software management team will r
 Same steps as above, but the `bloom-release` command needs another environment variable to be defined: 
 
 ```
-ROSDISTRO_INDEX_URL=https://raw.github.com/ros/rosdistro/master/index.yaml bloom-release mongodb_store -r hydro -t hydro
+ROSDISTRO_INDEX_URL=https://raw.github.com/ros/rosdistro/master/index.yaml bloom-release mongodb_store -r indigo -t indigo
 ```
   
