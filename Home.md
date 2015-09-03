@@ -90,9 +90,15 @@ index_url: https://raw.github.com/strands-project/rosdistro/strands-devel/index.
 
 1. update your rosdep cache:`rosdep update`
 
-## Releasing to the STRANDS Ubuntu Repository
+## Releasing to the STRANDS Ubuntu Repository (using Release Wizard)
 
-If no version of your reposiory has ever been released yet, get in touch with marc@hanheide.net (or if you are a STRANDS member read [this](https://github.com/strands-project/strands_management/wiki/STRANDS-release-procedures#releasing-a-repository-eg-mongodb_store-for-the-first-time))
+If your repository has been released before, you can use the "Release Wizard" to re-release the current head of you github repository very easily.  Simply navigate to http://strands-project.github.io/rosdistro/, enter the name of the repository (usually the last part of the github URI of the repository, e.g. `v4r` for https://github.com/strands-project/v4r) to be re-released and hit "release". This will trigger our build farm to generate all the required files and open a pull request in https://github.com/strands-project/rosdistro/pulls which, when accepted by one of the integration managers, will automatically (re-)build all Ubuntu packages required (also the ones depending on the repository you re-released). This normally takes some time (an hour or so).
+
+If no version of your repository has ever been released yet, get in touch with marc@hanheide.net. 
+
+## Releasing to the STRANDS Ubuntu Repository (Manual)
+
+If no version of your repository has ever been released yet, get in touch with marc@hanheide.net (or if you are a STRANDS member read [this](https://github.com/strands-project/strands_management/wiki/STRANDS-release-procedures#releasing-a-repository-eg-mongodb_store-for-the-first-time))
 
 1. Make sure you have configured your system to use the STRANDS ROS index (see [above](#one-time-setup-on-your-computer-for-your-accout)).
 1. simply follow this [simple guide](http://wiki.ros.org/bloom/Tutorials/ReleaseCatkinPackage#bloom.2BAC8-Tutorials.2BAC8-PrepareUpstream.Preparing_the_Upstream_Repository) to prepare your upstream repository. Usually this involved the following steps:
@@ -100,8 +106,6 @@ If no version of your reposiory has ever been released yet, get in touch with ma
   1. `git commit -a -m "updated Changelogs"` to commit the new logs
   1. `catkin_prepare_release` to bump the version number and tag the source with it (with `--bump {major|minor|patch}` to choose which version part to increase)
 1. run `bloom-release` as described [here](http://wiki.ros.org/bloom/Tutorials/ReleaseCatkinPackage#Release_the_catkin_Package), usually something like this: `bloom-release mongodb_store -t hydro -r hydro` with `hydro` replaced by `indigo` where needed and `mongodb_store` replaces with the name of you repository as configured in https://github.com/strands-project/rosdistro
-
-__Update__: Now [Jenkins](https://lcas.lincoln.ac.uk/jenkins/) has the powers to re-release repositories automatically. The requirement is that you have previously released the repository to the respective ROS distribution one before manually. Simply navigate to http://strands-project.github.io/rosdistro/, enter the name of the repo to be re-released and hit "release".
 
 ## Release to the official ROS rosdistro
 
