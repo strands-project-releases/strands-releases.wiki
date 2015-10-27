@@ -58,7 +58,7 @@ sudo apt-get autoremove --purge libqwt-dev
 
 ## Running a STRANDS system 
 
-To get started with a basic, simulated robot system that includes many of the core STRANDS packages, follow [this guide](https://github.com/strands-project-releases/strands-releases/wiki). Please report any problems with the instructions in the [issue tracker](https://github.com/strands-project-releases/strands-releases/issues).
+To get started with a basic, simulated robot system that includes many of the core STRANDS packages, follow [this guide](https://github.com/strands-project-releases/strands-releases/wiki/Example-STRANDS-System). Please report any problems with the instructions in the [issue tracker](https://github.com/strands-project-releases/strands-releases/issues).
 
 
 ***
