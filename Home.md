@@ -11,8 +11,7 @@ Check out our [STRANDS Release Status Reports](https://github.com/strands-projec
 # Using the STRANDS repository
 These steps are for a system administrator who wants to install STRANDS' release packages:
 
-1. Enable the ROS repositories: Accomplish all the steps under `1. Installation` http://wiki.ros.org/indigo/Installation/Ubuntu#Installation. No need to do the following steps after 1.3 for now.
-
+1. Enable the ROS repositories: Accomplish all the steps under `1. Installation` http://wiki.ros.org/indigo/Installation/Ubuntu#Installation.
 1. Enable the STRANDS repositories:
   1. Add the STRANDS public key to verify packages: 
 
