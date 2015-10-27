@@ -10,7 +10,7 @@ Follow the [software install instructions](https://github.com/strands-project-re
 
 ### Database
 
-Many of our packages rely on the [mongodb_store](http://wiki.ros.org/mongodb_store) database packate. You therefore need to start this prior to the rest of the system. The first time you run it, you need to create a directory to hold the data. This can be shared across multiple systems, or you can use one for each system you build. 
+Many of our packages rely on the [mongodb_store](http://wiki.ros.org/mongodb_store) database package. You therefore need to start this prior to the rest of the system. The first time you run it, you need to create a directory to hold the data. This can be shared across multiple systems, or you can use one for each system you build. 
 
 One time setup, with `$DATA_DIR` being where you're storing your databases:
 
