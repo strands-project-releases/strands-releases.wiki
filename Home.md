@@ -1,3 +1,9 @@
+_**This page is mostly deprecated. Most of the STRANDS software stack is available as part of the L-CAS ROS distribution (for ROS kinetic, at the tie of writing). Please read https://github.com/LCAS/rosdistro/wiki to understand how to install the packages.**_
+
+
+***
+
+
 The [STRANDS project](http://strands-project.eu) is committed to release its outcomes as open source. 
 ![github](https://camo.githubusercontent.com/82b228a3648bf44fc1163ef44c62fcc60081495e/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f6769746875622f726962626f6e732f666f726b6d655f6c6566745f7265645f6161303030302e706e67)
 
